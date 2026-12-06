@@ -48,7 +48,9 @@ window.PANTALLA_DATA = {
       imageSourceUrl: 'https://movies.disney.com/avengers-doomsday',
       lead: 'Héroes de distintos universos se enfrentarán a una amenaza existencial.',
       synopsis: 'En Avengers: Doomsday, héroes de tres universos distintos quedan en rumbo de colisión y deberán enfrentar una amenaza existencial. La fecha para Colombia todavía debe confirmarse con el distribuidor.',
-      timelineFact: 'Estreno oficial anunciado para el 18 de diciembre de 2026; la fecha para Colombia está pendiente de confirmación.'
+      timelineFact: 'Estreno oficial anunciado para el 18 de diciembre de 2026; la fecha para Colombia está pendiente de confirmación.',
+      cast: [['Robert Downey Jr.','Victor von Doom / Doctor Doom'],['Pedro Pascal','Reed Richards / Mister Fantastic'],['Chris Evans','Steve Rogers / Captain America'],['Chris Hemsworth','Thor'],['Florence Pugh','Yelena Belova']],
+      timelineEvents: [['Estreno oficial','Avengers: Doomsday','18 de diciembre de 2026; fecha para Colombia por confirmar.']]
     },
     {
       title: 'Dune: Parte 3',
@@ -65,7 +67,9 @@ window.PANTALLA_DATA = {
       imageSourceUrl: 'https://www.dunemovie.com/toolkit/',
       lead: 'Paul Atreides enfrenta las consecuencias de su reinado mientras regresan viejas alianzas y nuevas amenazas.',
       synopsis: 'Dune: Part Three se sitúa casi dos décadas después de que Paul Atreides tomara el control del Imperio. La película explora las consecuencias de su poder, el regreso de antiguos aliados y nuevas amenazas. Para Colombia, la fecha de estreno aún debe confirmarse.',
-      timelineFact: 'Estreno internacional anunciado a partir del 16 de diciembre de 2026; la fecha para Colombia está pendiente de confirmación.'
+      timelineFact: 'Estreno internacional anunciado a partir del 16 de diciembre de 2026; la fecha para Colombia está pendiente de confirmación.',
+      cast: [['Timothée Chalamet','Paul Atreides'],['Zendaya','Chani'],['Florence Pugh','Princess Irulan'],['Rebecca Ferguson','Lady Jessica'],['Jason Momoa','Duncan Idaho']],
+      timelineEvents: [['Estreno internacional','Dune: Parte 3','A partir del 16 de diciembre de 2026; fecha para Colombia por confirmar.']]
     }
   ],
   characterProfiles: {
