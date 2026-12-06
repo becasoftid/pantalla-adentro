@@ -10,6 +10,9 @@ const movies = Object.values(data.movies);
 if (movies.length !== 4) throw new Error('La cartelera debe contener cuatro películas');
 
 for (const movie of movies) {
+  if (movie.verification?.status !== 'provisional') {
+    throw new Error(`Estado de verificación ausente: ${movie.title}`);
+  }
   if (!movie.timeline || !Array.isArray(movie.timeline.events)) {
     throw new Error(`Cronología inválida: ${movie.title}`);
   }

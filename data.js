@@ -70,3 +70,12 @@ window.PANTALLA_DATA = {
     }
   }
 };
+
+Object.values(window.PANTALLA_DATA.movies).forEach(movie=>{
+  movie.verification={
+    status:'provisional',
+    label:'Datos editoriales provisionales',
+    note:'Confirma fechas, horarios, puntuaciones y fuentes oficiales antes de tomar una decisión comercial.'
+  };
+  movie.ratingType='editorial-provisional';
+});
