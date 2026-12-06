@@ -37,5 +37,19 @@ window.PANTALLA_DATA = {
       'La familia': 'Una presencia cotidiana que acompaña, interpreta y a veces tensiona la experiencia de la persona observada.',
       'El entorno': 'Más que un escenario, es una fuerza narrativa: los espacios y objetos devuelven fragmentos de memoria y cambian la forma de mirar lo vivido.'
     }
+  },
+  timelineCatalog: {
+    'Los Juegos del Hambre: Amanecer en la Cosecha': {
+      title: 'Cronología completa de Los Juegos del Hambre',
+      intro: 'Orden cronológico dentro del universo de Panem. La película actual aparece resaltada.',
+      events: [
+        ['64 años antes', 'Balada de pájaros cantores y serpientes', 'Coriolanus Snow acompaña a Lucy Gray Baird y comienza a definirse el sistema que convertirá los Juegos en un espectáculo.'],
+        ['24 años antes', 'Amanecer en la Cosecha', 'Haymitch Abernathy es seleccionado para el Segundo Vasallaje de los Veinticinco.'],
+        ['Año 0', 'Los Juegos del Hambre', 'Katniss Everdeen se ofrece como tributo y se convierte en el rostro inesperado de una rebelión.'],
+        ['Año 1', 'En llamas', 'El Capitolio intenta apagar la rebelión mientras Katniss y Peeta regresan a la arena.'],
+        ['Año 2', 'Sinsajo · Parte 1', 'La resistencia convierte a Katniss en símbolo y lleva la guerra a una nueva fase.'],
+        ['Año 2', 'Sinsajo · Parte 2', 'La revolución llega al Capitolio y Panem debe decidir qué hacer después de la guerra.']
+      ]
+    }
   }
 };
