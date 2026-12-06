@@ -35,7 +35,7 @@ window.PANTALLA_DATA = {
   upcomingMovies: [
     {
       title: 'Avengers: Doomsday',
-      release: 'Preestreno: 16 dic 2026 · estreno reportado: 17 dic 2026',
+      release: 'Estreno oficial: 18 dic 2026 · Colombia por confirmar',
       genre: 'Acción · Ciencia ficción',
       age: '+12',
       sourceLabel: 'Colombia.com',
@@ -45,11 +45,14 @@ window.PANTALLA_DATA = {
       visual: 'linear-gradient(145deg,#172033 0%,#28416f 52%,#77a6a8 100%)',
       imageUrl: 'https://lumiere-a.akamaihd.net/v1/images/g_movies_avengersdoomsday_final_poster_53e86aac.jpeg?region=0%2C0%2C1300%2C730',
       imageCredit: 'Imagen promocional oficial · Marvel Studios / Disney',
-      imageSourceUrl: 'https://movies.disney.com/avengers-doomsday'
+      imageSourceUrl: 'https://movies.disney.com/avengers-doomsday',
+      lead: 'Héroes de distintos universos se enfrentarán a una amenaza existencial.',
+      synopsis: 'En Avengers: Doomsday, héroes de tres universos distintos quedan en rumbo de colisión y deberán enfrentar una amenaza existencial. La fecha para Colombia todavía debe confirmarse con el distribuidor.',
+      timelineFact: 'Estreno oficial anunciado para el 18 de diciembre de 2026; la fecha para Colombia está pendiente de confirmación.'
     },
     {
       title: 'Dune: Parte 3',
-      release: 'Preestreno: 16 dic 2026 · estreno reportado: 17 dic 2026',
+      release: 'Estreno internacional: 16 dic 2026 · Colombia por confirmar',
       genre: 'Acción · Ciencia ficción',
       age: '+12',
       sourceLabel: 'Colombia.com',
@@ -59,7 +62,10 @@ window.PANTALLA_DATA = {
       visual: 'linear-gradient(145deg,#17141c 0%,#7c4a2f 48%,#d6b26a 100%)',
       imageUrl: 'https://www.dunemovie.com/toolkit/media/official_art/DUNE_3_TT_Apple_Poster_2764x4096.jpg',
       imageCredit: 'Imagen promocional oficial · Warner Bros. / Legendary',
-      imageSourceUrl: 'https://www.dunemovie.com/toolkit/'
+      imageSourceUrl: 'https://www.dunemovie.com/toolkit/',
+      lead: 'Paul Atreides enfrenta las consecuencias de su reinado mientras regresan viejas alianzas y nuevas amenazas.',
+      synopsis: 'Dune: Part Three se sitúa casi dos décadas después de que Paul Atreides tomara el control del Imperio. La película explora las consecuencias de su poder, el regreso de antiguos aliados y nuevas amenazas. Para Colombia, la fecha de estreno aún debe confirmarse.',
+      timelineFact: 'Estreno internacional anunciado a partir del 16 de diciembre de 2026; la fecha para Colombia está pendiente de confirmación.'
     }
   ],
   characterProfiles: {
