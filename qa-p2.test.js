@@ -36,14 +36,17 @@ if (!index.includes("count===1?'película':'películas'")) throw new Error('El c
 if (index.includes("filmSearch').value+' '+document.getElementById('navSearch').value")) {
   throw new Error('La búsqueda global no debe alterar el filtro de cartelera');
 }
-if (!index.includes("filter(movie=>movie.tags.includes('proximos'))")) {
-  throw new Error('Próximamente debe construirse únicamente con películas próximas');
+if (!index.includes('window.PANTALLA_DATA.upcomingMovies')) {
+  throw new Error('Próximamente debe construirse con el catálogo investigado');
 }
 if (!index.includes("agenda.id='editorial'")) {
   throw new Error('El contenido editorial debe quedar separado de Próximamente');
 }
 if (!index.includes('No hay próximos estrenos confirmados')) {
   throw new Error('Próximamente debe tener un estado vacío honesto');
+}
+if (!Array.isArray(data.upcomingMovies) || data.upcomingMovies.some(movie => !movie.sourceUrl || !movie.verifiedAt)) {
+  throw new Error('Cada próximo estreno debe conservar fuente y fecha de verificación');
 }
 
 console.log('QA P2 contenido, accesibilidad y regresiones: PASS');

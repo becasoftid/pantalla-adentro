@@ -32,6 +32,30 @@ window.PANTALLA_DATA = {
     'La Nueva Focker': {title:'La Nueva Focker',age:'+13',runtime:'1 h 45 min',genre:'Comedia',release:'Estreno: 26 nov 2026',score:'★ 7.9',rating:'★ 7.9 / 10',status:'En cartelera',tags:'cartelera personajes',poster:'poster-focker.svg',trailer:'YPnJ0d94FrA',lead:'Una visita familiar vuelve a poner todas las verdades sobre la mesa.',synopsis:'Ben Stiller y Robert De Niro regresan junto a una nueva generación para otro capítulo de la franquicia La familia de mi novia. La reunión familiar vuelve a poner a prueba las lealtades, los secretos y las diferencias entre los Focker y los Byrnes.',cardSynopsis:'Una familia, una visita incómoda y demasiadas verdades en la mesa.',cast:[['Greg Focker','padre que intenta mantener la calma familiar'],['Jack Byrnes','suegro y antiguo agente que todavía examina cada decisión'],['Pam Focker','hija de los Byrnes y puente entre las dos familias'],['La nueva generación','los hijos que heredan las tensiones y el humor de ambas familias']],timeline:{title:'Cronología de La familia de mi novia',intro:'Esta película pertenece a una franquicia; el orden mostrado es cronológico de estreno.',events:[['2000','Los padres de ella','Greg conoce a los Byrnes y descubre que ganarse la aprobación de Jack será una misión difícil.'],['2004','Los padres de él','Las dos familias se conocen y las diferencias entre sus mundos aumentan el caos.'],['2010','Ahora los padres son ellos','Greg y Pam forman su propia familia mientras intentan no repetir los métodos de sus padres.'],['2026','La Nueva Focker','Una nueva reunión familiar reabre viejas tensiones y suma una nueva generación al conflicto.']]}},
     'Behemoth!': {title:'Behemoth!',age:'+13',runtime:'2 h 4 min',genre:'Documental · Drama',release:'Estreno: 3 dic 2026',score:'★ 8.0',rating:'★ 8.0 / 10',status:'En cartelera',tags:'cartelera trama',poster:'poster-behemoth.svg',trailer:null,lead:'Una historia que observa la vida, el cuerpo y sus fragmentos.',synopsis:'Una mirada fragmentada a la vida y a las piezas que construyen una identidad cuando todo alrededor parece moverse.',cardSynopsis:'Una historia que observa la vida, el cuerpo y sus fragmentos.',cast:[['La persona observada','centro íntimo de una experiencia sobre cuerpo, memoria y percepción'],['La familia','presencia que revela las tensiones de la vida cotidiana'],['El entorno','espacio que devuelve preguntas sobre identidad y transformación']],timeline:{title:'Historia de Behemoth!',intro:'Película independiente: se muestra únicamente esta película.',events:[]}}
   },
+  upcomingMovies: [
+    {
+      title: 'Avengers: Doomsday',
+      release: 'Preestreno: 16 dic 2026 · estreno reportado: 17 dic 2026',
+      genre: 'Acción · Ciencia ficción',
+      age: '+12',
+      sourceLabel: 'Colombia.com',
+      sourceUrl: 'https://www.colombia.com/cine/noticias/estrenos-de-cine-de-diciembre-2026-las-peliculas-que-llegan-614475',
+      verifiedAt: '6 dic 2026',
+      confidence: 'reported',
+      visual: 'linear-gradient(145deg,#172033 0%,#28416f 52%,#77a6a8 100%)'
+    },
+    {
+      title: 'Dune: Parte 3',
+      release: 'Preestreno: 16 dic 2026 · estreno reportado: 17 dic 2026',
+      genre: 'Acción · Ciencia ficción',
+      age: '+12',
+      sourceLabel: 'Colombia.com',
+      sourceUrl: 'https://www.colombia.com/cine/noticias/estrenos-de-cine-de-diciembre-2026-las-peliculas-que-llegan-614475',
+      verifiedAt: '6 dic 2026',
+      confidence: 'reported',
+      visual: 'linear-gradient(145deg,#17141c 0%,#7c4a2f 48%,#d6b26a 100%)'
+    }
+  ],
   characterProfiles: {
     'Los Juegos del Hambre: Amanecer en la Cosecha': {
       'Haymitch Abernathy': 'Un tributo ingenioso y vulnerable que aprende a leer el espectáculo del Capitolio para sobrevivir sin perder completamente su identidad.',
