@@ -107,6 +107,8 @@
       card.append(link,actions);
     });
     const cardStyle=document.createElement('style');cardStyle.textContent='.film-link{display:block;color:inherit;text-decoration:none}.film-actions{padding:0 15px 15px}';document.head.append(cardStyle);
+    const accessibilityStyle=document.createElement('style');accessibilityStyle.textContent='@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}';document.head.append(accessibilityStyle);
+    const freshness=document.querySelector('.freshness');if(freshness&&window.PANTALLA_DATA.lastUpdated)freshness.textContent='Cartelera revisada · '+window.PANTALLA_DATA.lastUpdated;
   </script>
 </body>
 </html>

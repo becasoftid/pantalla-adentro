@@ -129,6 +129,6 @@ document.getElementById('characterDialogClose').addEventListener('click',()=>cha
   const ratingCopy=document.querySelector('#historia .two-col article:nth-child(2) p');
   if(ratingCopy)ratingCopy.textContent='Puntuación provisional de Pantalla Adentro; no representa una calificación oficial ni un promedio externo.';
   document.querySelectorAll('.video-fallback strong').forEach(node=>node.textContent='Tráiler externo · origen por confirmar');
-  const motionStyle=document.createElement('style');motionStyle.textContent='@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}';document.head.append(motionStyle);
+  const motionStyle=document.createElement('style');motionStyle.textContent='@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media (max-width:560px){.nav{gap:10px;padding-left:16px;padding-right:16px}.brand{min-width:0;flex:1}.search{width:min(100%,205px)}}';document.head.append(motionStyle);
 </script>
 </body></html>
