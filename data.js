@@ -42,7 +42,10 @@ window.PANTALLA_DATA = {
       sourceUrl: 'https://www.colombia.com/cine/noticias/estrenos-de-cine-de-diciembre-2026-las-peliculas-que-llegan-614475',
       verifiedAt: '6 dic 2026',
       confidence: 'reported',
-      visual: 'linear-gradient(145deg,#172033 0%,#28416f 52%,#77a6a8 100%)'
+      visual: 'linear-gradient(145deg,#172033 0%,#28416f 52%,#77a6a8 100%)',
+      imageUrl: 'https://lumiere-a.akamaihd.net/v1/images/g_movies_avengersdoomsday_final_poster_53e86aac.jpeg?region=0%2C0%2C1300%2C730',
+      imageCredit: 'Imagen promocional oficial · Marvel Studios / Disney',
+      imageSourceUrl: 'https://movies.disney.com/avengers-doomsday'
     },
     {
       title: 'Dune: Parte 3',
@@ -53,7 +56,10 @@ window.PANTALLA_DATA = {
       sourceUrl: 'https://www.colombia.com/cine/noticias/estrenos-de-cine-de-diciembre-2026-las-peliculas-que-llegan-614475',
       verifiedAt: '6 dic 2026',
       confidence: 'reported',
-      visual: 'linear-gradient(145deg,#17141c 0%,#7c4a2f 48%,#d6b26a 100%)'
+      visual: 'linear-gradient(145deg,#17141c 0%,#7c4a2f 48%,#d6b26a 100%)',
+      imageUrl: 'https://www.dunemovie.com/toolkit/media/official_art/DUNE_3_TT_Apple_Poster_2764x4096.jpg',
+      imageCredit: 'Imagen promocional oficial · Warner Bros. / Legendary',
+      imageSourceUrl: 'https://www.dunemovie.com/toolkit/'
     }
   ],
   characterProfiles: {
