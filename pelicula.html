@@ -129,7 +129,8 @@ document.getElementById('characterDialogClose').addEventListener('click',()=>cha
   const ratingCopy=document.querySelector('#historia .two-col article:nth-child(2) p');
   if(ratingCopy)ratingCopy.textContent='Puntuación provisional de Pantalla Adentro; no representa una calificación oficial ni un promedio externo.';
   const trustNote=document.querySelector('.note');
-  if(trustNote&&movie.verification)trustNote.textContent=movie.verification.label+'. '+movie.verification.note+' La historia, los personajes y la cronología son análisis de Pantalla Adentro; salas y horarios deben sincronizarse con las fuentes oficiales.';
+  const verification=movie.verification||{label:'Datos editoriales provisionales',note:'Confirma fechas, horarios, puntuaciones y fuentes oficiales antes de tomar una decisión comercial.'};
+  if(trustNote)trustNote.textContent=verification.label+'. '+verification.note+' La historia, los personajes y la cronología son análisis de Pantalla Adentro; salas y horarios deben sincronizarse con las fuentes oficiales.';
   document.querySelectorAll('.video-fallback strong').forEach(node=>node.textContent='Tráiler externo · origen por confirmar');
   if(movie.localPoster)document.getElementById('moviePoster').style.backgroundImage=`url("${movie.poster}"),url("${movie.localPoster}")`;
   document.querySelectorAll('#timeline .event-thumb').forEach((thumb,index)=>{const title=document.querySelectorAll('#timeline .event h3')[index]?.textContent.trim();const item=(window.PANTALLA_DATA.movies||{})[title];if(item?.localPoster)thumb.style.backgroundImage=`url("${item.poster}"),url("${item.localPoster}")`});
