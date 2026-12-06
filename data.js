@@ -39,9 +39,9 @@ window.PANTALLA_DATA = {
       'El Capitolio': 'La institución que diseña las reglas, controla el relato y convierte el sufrimiento de los distritos en entretenimiento político.'
     },
     'Hexed: Bienvenidos a Hexe': {
-      'Elio': 'Un protagonista curioso que llega a un mundo desconocido y debe decidir si adapta su voz a las reglas de Hexe o se atreve a cambiarlas.',
-      'La comunidad de Hexe': 'Un personaje colectivo: primero parece un lugar mágico y acogedor, pero también funciona como espejo de los prejuicios y deseos de quienes lo habitan.',
-      'Su familia': 'El vínculo que acompaña a Elio desde la duda. Representa el afecto, las expectativas y la tensión entre proteger a alguien y dejarlo crecer.'
+      'Billie Doe': 'Una adolescente impulsiva que descubre habilidades mágicas y debe aprender a usarlas sin perder su propia voz.',
+      'Alice Doe': 'La madre de Billie, cuya conexión con el mundo de las brujas revela el vínculo entre memoria familiar y pertenencia.',
+      'Queen Celeste': 'Una figura de poder que intenta conservar su dominio sobre Hexe mientras Billie cuestiona sus reglas.'
     },
     'La Nueva Focker': {
       'Greg Focker': 'Un padre que intenta mantener la paz mientras descubre que sus buenas intenciones también pueden reproducir las tensiones familiares que quería evitar.',
