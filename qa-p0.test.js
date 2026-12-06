@@ -32,7 +32,8 @@ for (const element of ['filterCity', 'filterCinema']) {
   });
 }
 
-const document = { getElementById(id) { return state[id]; } };
+const cinemaLinks = { 'Cine Colombia': 'https://www.cinecolombia.com/', Cinemark: 'https://www.cinemark.com.co/' };
+const document = { getElementById(id) { return state[id]; }, querySelector() { return { innerHTML: '' }; } };
 const filtersDialog = { opened: false, closed: false, showModal() { this.opened = true; }, close() { this.closed = true; } };
 const places = { 'Cine Colombia': { Bogotá: ['Andino'], Medellín: ['Santafé Medellín'] }, Cinemark: { Medellín: ['El Tesoro'] } };
 let showingFormat = 'Todos';
@@ -49,7 +50,7 @@ vm.runInNewContext(`${functionSource('renderPlaces')}\n${functionSource('openFil
 });
 
 // Re-evaluamos con referencias mutables para comprobar el flujo completo.
-const context = { document, filtersDialog, places, showingFormat, showingLanguage };
+const context = { document, filtersDialog, places, cinemaLinks, updatedAt: '5 dic 2026', showingFormat, showingLanguage };
 vm.runInNewContext(`${functionSource('renderPlaces')}\n${functionSource('openFilters')}\n${functionSource('applyFilters')}`, context);
 context.openFilters();
 if (!filtersDialog.opened || state.filterCity.options.length !== 2 || state.filterCinema.options.length !== 3) throw new Error('openFilters no cargó las opciones');

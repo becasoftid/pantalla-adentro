@@ -1,4 +1,13 @@
 window.PANTALLA_DATA = {
+  lastUpdated: '5 dic 2026',
+  cinemaLinks: {
+    'Cine Colombia': 'https://www.cinecolombia.com/',
+    Cinemark: 'https://www.cinemark.com.co/',
+    Procinal: 'https://procinal.com.co/',
+    'Royal Films': 'https://cinemasroyalfilms.com/',
+    'Cinépolis': 'https://cinepolis.com.co/',
+    Cineland: 'https://cineland.com.co/'
+  },
   featuredTitle: 'Los Juegos del Hambre: Amanecer en la Cosecha',
   movies: {
     'Los Juegos del Hambre: Amanecer en la Cosecha': {title:'Los Juegos del Hambre: Amanecer en la Cosecha',age:'+13',runtime:'2 h 38 min',genre:'Acción · Fantasía · Aventura',release:'Estreno: 19 nov 2026',score:'★ 8.8',rating:'★ 8.8 / 10',status:'En cartelera',tags:'cartelera personajes',poster:'poster-hunger.svg',trailer:'swR19ii5_z8',lead:'Veinticuatro años antes de Katniss, un joven Haymitch Abernathy es elegido para competir en el Segundo Vasallaje de los Veinticinco.',synopsis:'Ambientada 24 años antes de la saga de Katniss, un joven Haymitch Abernathy es seleccionado para competir en los 50º Juegos del Hambre, conocidos como el Segundo Vasallaje de los Veinticinco. Para esta edición, cada distrito debe enviar el doble de tributos al Capitolio.',cardSynopsis:'Haymitch entra a los juegos que cambiarán para siempre la historia de Panem.',cast:[['Haymitch Abernathy','tributo que aprende a sobrevivir al espectáculo'],['Lenore Dove','vínculo emocional y memoria del distrito'],['El Capitolio','antagonista institucional de la historia']],timeline:{title:'Historia y cronología de Panem',intro:'Esta entrega funciona como precuela de la saga principal.',events:[['24 años antes','Amanecer en la Cosecha','Haymitch es seleccionado para el Segundo Vasallaje de los Veinticinco.'],['Décadas después','Los Juegos del Hambre','Katniss Everdeen se convierte en el rostro de una rebelión.'],['Última etapa','La revolución de Panem','La historia deja de ser un espectáculo y se convierte en resistencia.']]}},
