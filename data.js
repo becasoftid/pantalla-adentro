@@ -24,7 +24,11 @@ window.PANTALLA_DATA = {
     'Los padres de ella': 'https://d17.gonet.tv/api/obr/porad_booklet_4230fce2fab43eab01939de2e4ce0b3d-960.jpg',
     'Los padres de él': 'https://pics.filmaffinity.com/Los_padres_de_ael-291617670-large.jpg',
     'Ahora los padres son ellos': 'https://image.tmdb.org/t/p/original/90mwPRNMmX9RUGVgKMJMJNQnYX8.jpg',
-    'La Nueva Focker': 'https://media2.firstshowing.net/firstshowing/img18/fockerinlawredpostermainimg59.jpg'
+    'La Nueva Focker': 'https://media2.firstshowing.net/firstshowing/img18/fockerinlawredpostermainimg59.jpg',
+    'The Avengers': 'https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwIVtwzv7iB7pZcK.png',
+    'Avengers: Age of Ultron': 'https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg',
+    'Avengers: Infinity War': 'https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg',
+    'Avengers: Endgame': 'https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg'
   },
   movies: {
     'Los Juegos del Hambre: Amanecer en la Cosecha': {title:'Los Juegos del Hambre: Amanecer en la Cosecha',age:'+13',runtime:'2 h 38 min',genre:'Acción · Fantasía · Aventura',release:'Estreno: 19 nov 2026',score:'★ 8.8',rating:'★ 8.8 / 10',status:'En cartelera',tags:'cartelera personajes',poster:'poster-hunger.svg',trailer:'swR19ii5_z8',lead:'Veinticuatro años antes de Katniss, un joven Haymitch Abernathy es elegido para competir en el Segundo Vasallaje de los Veinticinco.',synopsis:'Ambientada 24 años antes de la saga de Katniss, un joven Haymitch Abernathy es seleccionado para competir en los 50º Juegos del Hambre, conocidos como el Segundo Vasallaje de los Veinticinco. Para esta edición, cada distrito debe enviar el doble de tributos al Capitolio.',cardSynopsis:'Haymitch entra a los juegos que cambiarán para siempre la historia de Panem.',cast:[['Haymitch Abernathy','tributo que aprende a sobrevivir al espectáculo'],['Lenore Dove','vínculo emocional y memoria del distrito'],['El Capitolio','antagonista institucional de la historia']],timeline:{title:'Historia y cronología de Panem',intro:'Esta entrega funciona como precuela de la saga principal.',events:[['24 años antes','Amanecer en la Cosecha','Haymitch es seleccionado para el Segundo Vasallaje de los Veinticinco.'],['Décadas después','Los Juegos del Hambre','Katniss Everdeen se convierte en el rostro de una rebelión.'],['Última etapa','La revolución de Panem','La historia deja de ser un espectáculo y se convierte en resistencia.']]}},
@@ -106,6 +110,17 @@ window.PANTALLA_DATA = {
         ['Año 1', 'En llamas', 'El Capitolio intenta apagar la rebelión mientras Katniss y Peeta regresan a la arena.'],
         ['Año 2', 'Sinsajo · Parte 1', 'La resistencia convierte a Katniss en símbolo y lleva la guerra a una nueva fase.'],
         ['Año 2', 'Sinsajo · Parte 2', 'La revolución llega al Capitolio y Panem debe decidir qué hacer después de la guerra.']
+      ]
+    },
+    'Avengers: Doomsday': {
+      title: 'Cronología de la saga Avengers',
+      intro: 'Orden de estreno de las películas principales de Avengers. La película próxima aparece resaltada.',
+      events: [
+        ['2012', 'The Avengers', 'Los héroes se reúnen por primera vez para enfrentar la invasión de Nueva York.'],
+        ['2015', 'Avengers: Age of Ultron', 'El equipo combate a Ultron y enfrenta las consecuencias de crear una inteligencia artificial.'],
+        ['2018', 'Avengers: Infinity War', 'Thanos reúne las Gemas del Infinito y los héroes intentan detenerlo.'],
+        ['2019', 'Avengers: Endgame', 'Los Vengadores intentan revertir las consecuencias del chasquido y cerrar la saga del Infinito.'],
+        ['2026', 'Avengers: Doomsday', 'Próximo estreno: fecha oficial internacional anunciada; fecha para Colombia por confirmar.']
       ]
     }
   }
