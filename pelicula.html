@@ -77,7 +77,7 @@ enhanceDetailSections();
 </script>
 <script>
 const characterDialog=document.getElementById('characterDialog');
-function openCharacterDescription(person){const name=person.querySelector('b').textContent;const description=person.querySelector('span').textContent;document.getElementById('characterDialogTitle').textContent=name;document.getElementById('characterDialogDescription').textContent=description;document.getElementById('characterDialogContext').textContent=`En ${movie.title}, ${name} forma parte del conflicto central y ayuda a desarrollar la lectura de la historia.`;characterDialog.showModal()}
+function openCharacterDescription(person){const name=person.querySelector('b').textContent;const description=person.querySelector('span').textContent;const profiles=(window.PANTALLA_DATA.characterProfiles&&window.PANTALLA_DATA.characterProfiles[movie.title])||{};document.getElementById('characterDialogTitle').textContent=name;document.getElementById('characterDialogDescription').textContent=description;document.getElementById('characterDialogContext').textContent=profiles[name]||`En ${movie.title}, ${name} forma parte del conflicto central y ayuda a desarrollar la lectura de la historia.`;characterDialog.showModal()}
 document.querySelectorAll('#castList .person').forEach(person=>{person.addEventListener('click',()=>openCharacterDescription(person));person.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();openCharacterDescription(person)}})});
 document.getElementById('characterDialogClose').addEventListener('click',()=>characterDialog.close());characterDialog.addEventListener('click',event=>{if(event.target===characterDialog)characterDialog.close()});
 </script>
