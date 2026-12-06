@@ -35,7 +35,7 @@
 .availability-controls{align-items:flex-end}.availability-controls select{min-width:190px;width:100%}.filters-grid select{min-width:0;width:100%;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.filter-button{white-space:nowrap}.state-selects{display:none}
 </style>
 <body>
-<script src="data.js"></script><script>Object.values(window.PANTALLA_DATA.movies).forEach(movie=>{const image=window.PANTALLA_DATA.imageSources&&window.PANTALLA_DATA.imageSources[movie.title];if(image)movie.poster=image})</script>
+<script src="data.js"></script><script>Object.values(window.PANTALLA_DATA.movies).forEach(movie=>{const image=window.PANTALLA_DATA.imageSources&&window.PANTALLA_DATA.imageSources[movie.title];if(image){movie.localPoster=movie.poster;movie.poster=image}})</script>
 <div class="topbar">La función destacada <b>se actualiza con la cartelera.</b></div>
 <nav class="nav"><a class="brand" href="index.html" aria-label="Pantalla Adentro, inicio"><span class="brandmark" aria-hidden="true"></span><span><strong>Pantalla Adentro</strong><small>Cine para quedarse pensando</small></span></a><button class="mobile-toggle" id="mobileMenuToggle" type="button" aria-label="Abrir navegación" aria-expanded="false">Menú</button><div class="navlinks" id="navLinks"><a href="index.html#cartelera">Cartelera</a><a href="index.html#proximos">Próximamente</a><a href="index.html#personajes">Personajes</a><a href="#donde-verla">Dónde verla</a></div><div class="search-wrap"><input id="navSearch" class="search" aria-label="Buscar películas" placeholder="Buscar una película…"><div id="globalSearchResults" class="search-results" hidden></div></div></nav>
 <main class="page"><div class="crumb"><a href="index.html">Inicio</a> / <a href="index.html#cartelera">Cartelera</a> / Ficha de película</div>
@@ -129,6 +129,8 @@ document.getElementById('characterDialogClose').addEventListener('click',()=>cha
   const ratingCopy=document.querySelector('#historia .two-col article:nth-child(2) p');
   if(ratingCopy)ratingCopy.textContent='Puntuación provisional de Pantalla Adentro; no representa una calificación oficial ni un promedio externo.';
   document.querySelectorAll('.video-fallback strong').forEach(node=>node.textContent='Tráiler externo · origen por confirmar');
+  if(movie.localPoster)document.getElementById('moviePoster').style.backgroundImage=`url("${movie.poster}"),url("${movie.localPoster}")`;
+  document.querySelectorAll('#timeline .event-thumb').forEach((thumb,index)=>{const title=document.querySelectorAll('#timeline .event h3')[index]?.textContent.trim();const item=(window.PANTALLA_DATA.movies||{})[title];if(item?.localPoster)thumb.style.backgroundImage=`url("${item.poster}"),url("${item.localPoster}")`});
   const motionStyle=document.createElement('style');motionStyle.textContent='@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}@media (max-width:560px){.nav{gap:10px;padding-left:16px;padding-right:16px}.brand{min-width:0;flex:1}.search{width:min(100%,205px)}}';document.head.append(motionStyle);
 </script>
 </body></html>
